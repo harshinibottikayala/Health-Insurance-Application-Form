@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Insurance Application Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="form-card">
+      <header class="form-header">
+        <div class="brand-mark" aria-hidden="true">+</div>
+        <p class="eyebrow">HEALTH COVERAGE • APPLICATION</p>
+        <h1>Health Insurance<br><span>Application Form</span></h1>
+        <p class="intro">Complete the details below to begin your health coverage application.</p>
+      </header>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend><span>01</span> Personal information</legend>
+          <div class="grid two">
+            <label>Full name
+              <input type="text" name="fullName" placeholder="Enter your full name" autocomplete="name" required minlength="3">
+            </label>
+            <label>Date of birth
+              <input type="date" name="dob" required>
+            </label>
+            <label>Email address
+              <input type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+            </label>
+            <label>Mobile number
+              <input type="tel" name="phone" placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" maxlength="10" required>
+            </label>
+            <label>Gender
+              <select name="gender" required>
+                <option value="" disabled selected>Select gender</option>
+                <option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option>
+              </select>
+            </label>
+            <label>Occupation
+              <input type="text" name="occupation" placeholder="Your occupation" required>
+            </label>
+          </div>
+          <label>Residential address
+            <textarea name="address" rows="3" placeholder="Door no., street, area, city, state and PIN code" required minlength="10"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>02</span> Policy details</legend>
+          <div class="grid two">
+            <label>Plan type
+              <select name="plan" required>
+                <option value="" disabled selected>Choose a plan</option>
+                <option>Individual</option><option>Family floater</option><option>Senior citizen</option>
+              </select>
+            </label>
+            <label>Sum insured
+              <select name="coverage" required>
+                <option value="" disabled selected>Select coverage amount</option>
+                <option>₹2,00,000</option><option>₹5,00,000</option><option>₹10,00,000</option><option>₹15,00,000</option><option>₹25,00,000</option>
+              </select>
+            </label>
+            <label>Preferred start date
+              <input type="date" name="startDate" required>
+            </label>
+            <label>Number of members to be covered
+              <input type="number" name="members" min="1" max="12" value="1" required>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>03</span> Health declaration</legend>
+          <p class="question">Do you have any pre-existing medical condition?</p>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="condition" value="yes" required> Yes</label>
+            <label class="choice"><input type="radio" name="condition" value="no"> No</label>
+          </div>
+          <label>If yes, provide details <span class="optional">(optional)</span>
+            <textarea name="medicalDetails" rows="2" placeholder="Briefly mention the condition, if applicable"></textarea>
+          </label>
+          <label class="checkline">
+            <input type="checkbox" name="declaration" required>
+            <span>I confirm that the information provided is accurate to the best of my knowledge.</span>
+          </label>
+        </fieldset>
+
+        <div class="actions">
+          <button class="submit-btn" type="submit">Submit application <span>→</span></button>
+          <button class="reset-btn" type="reset">Reset form</button>
+        </div>
+        <p class="privacy-note">Your information is used only for this sample application form.</p>
+      </form>
+    </section>
+    <footer>HEALTHCARE <span>•</span> COVERAGE MADE CLEAR</footer>
+  </main>
+</body>
+</html>
